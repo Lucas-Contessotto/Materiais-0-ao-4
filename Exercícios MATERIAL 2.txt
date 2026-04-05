@@ -1,0 +1,337 @@
+Exercícios MATERIAL 2
+
+--------------------------------
+
+STRUCT ↓
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    string nome, sintoma;
+    int idade;
+    char continuar;
+
+    do {
+        cout << "Nome: ";
+        cin >> nome;
+
+        cout << "Idade: ";
+        cin >> idade;
+
+        cout << "Sintoma: ";
+        cin >> sintoma;
+
+        cout << "\nPaciente cadastrado!\n";
+
+        cout << "Deseja continuar? (s/n): ";
+        cin >> continuar;
+
+    } while(continuar == 's' || continuar == 'S');
+
+    return 0;
+}
+
+
+---------------------------------------
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    string titulo, autor;
+    int ano;
+
+    do {
+        cout << "Titulo: ";
+        cin >> titulo;
+
+        if(titulo == "fim") break;
+
+        cout << "Autor: ";
+        cin >> autor;
+
+        cout << "Ano: ";
+        cin >> ano;
+
+        cout << "Livro cadastrado!\n\n";
+
+    } while(true);
+
+    return 0;
+}
+
+
+----------------------------------------
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    float enredo, atuacao, efeitos, media;
+    char continuar;
+
+    do {
+        cout << "Nota enredo: ";
+        cin >> enredo;
+
+        cout << "Nota atuacao: ";
+        cin >> atuacao;
+
+        cout << "Nota efeitos: ";
+        cin >> efeitos;
+
+        media = (enredo + atuacao + efeitos) / 3;
+
+        cout << "Media: " << media << endl;
+
+        cout << "Deseja avaliar outro filme? (s/n): ";
+        cin >> continuar;
+
+    } while(continuar == 's' || continuar == 'S');
+
+    return 0;
+}
+
+
+----------------------------------------------
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    string nome[100];
+    float nota[100];
+    string status[100];
+    int i = 0;
+    char continuar;
+
+    do {
+        cout << "Nome: ";
+        cin >> nome[i];
+
+        cout << "Nota: ";
+        cin >> nota[i];
+
+        if(nota[i] >= 6)
+            status[i] = "Aprovado";
+        else
+            status[i] = "Reprovado";
+
+        i++;
+
+        cout << "Deseja continuar? (s/n): ";
+        cin >> continuar;
+
+    } while(continuar == 's' || continuar == 'S');
+
+    cout << "\n--- Resultados ---\n";
+    for(int j = 0; j < i; j++) {
+        cout << nome[j] << " - " << nota[j] << " - " << status[j] << endl;
+    }
+
+    return 0;
+}
+
+------------------------------------------
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    string prato;
+    int quantidade;
+    float preco;
+
+    do {
+        cout << "Nome do prato: ";
+        cin >> prato;
+
+        cout << "Quantidade: ";
+        cin >> quantidade;
+
+        cout << "Preco total (digite 0 para sair): ";
+        cin >> preco;
+
+        if(preco == 0) break;
+
+        cout << "Pedido registrado!\n\n";
+
+    } while(true);
+
+    return 0;
+}
+
+
+-------------------------//--------------------------
+
+TYPEDEF ↓
+
+
+#include <iostream>
+using namespace std;
+
+struct Pessoa {
+    string nome;
+    string endereco;
+    string cpf;
+    int idade;
+};
+
+int main() {
+    Pessoa p[5];
+
+    for(int i = 0; i < 5; i++) {
+        cout << "\nPessoa " << i+1 << endl;
+
+        cout << "Nome: ";
+        cin >> p[i].nome;
+
+        cout << "Endereco: ";
+        cin >> p[i].endereco;
+
+        cout << "CPF: ";
+        cin >> p[i].cpf;
+
+        cout << "Idade: ";
+        cin >> p[i].idade;
+    }
+
+    cout << "\n--- Dados ---\n";
+    for(int i = 0; i < 5; i++) {
+        cout << p[i].nome << " | " << p[i].endereco << " | "
+             << p[i].cpf << " | " << p[i].idade << endl;
+    }
+
+    return 0;
+}
+
+
+----------------------------------------
+
+#include <iostream>
+using namespace std;
+
+struct Animal {
+    string nome;
+    string especie;
+    int idade;
+    float peso;
+};
+
+typedef Animal ListaAnimais[10];
+
+int main() {
+    ListaAnimais zoo;
+
+    for(int i = 0; i < 10; i++) {
+        cout << "\nAnimal " << i+1 << endl;
+
+        cout << "Nome: ";
+        cin >> zoo[i].nome;
+
+        cout << "Especie: ";
+        cin >> zoo[i].especie;
+
+        cout << "Idade: ";
+        cin >> zoo[i].idade;
+
+        cout << "Peso: ";
+        cin >> zoo[i].peso;
+    }
+
+    cout << "\n--- Animais ---\n";
+    for(int i = 0; i < 10; i++) {
+        cout << zoo[i].nome << " | " << zoo[i].especie << " | "
+             << zoo[i].idade << " | " << zoo[i].peso << "kg\n";
+    }
+
+    return 0;
+}
+
+
+-----------------------------------------
+
+
+#include <iostream>
+using namespace std;
+
+struct Endereco {
+    string rua;
+    string cidade;
+    string cep;
+};
+
+typedef Endereco TipoEndereco;
+
+int main() {
+    TipoEndereco e;
+
+    cout << "Rua: ";
+    cin >> e.rua;
+
+    cout << "Cidade: ";
+    cin >> e.cidade;
+
+    cout << "CEP: ";
+    cin >> e.cep;
+
+    cout << "\nEndereco:\n";
+    cout << e.rua << ", " << e.cidade << " - " << e.cep;
+
+    return 0;
+}
+
+-------------------------------------------
+
+#include <iostream>
+using namespace std;
+
+typedef int VetorInteiros[5];
+
+int main() {
+    VetorInteiros v = {10, 20, 30, 40, 50};
+
+    for(int i = 0; i < 5; i++) {
+        cout << v[i] << endl;
+    }
+
+    return 0;
+}
+
+-------------------------------------------
+
+#include <iostream>
+using namespace std;
+
+enum Cores {vermelho = 1, verde, azul};
+typedef Cores TipoCor;
+
+int main() {
+    TipoCor cor;
+    int opcao;
+
+    cout << "Escolha uma cor:\n";
+    cout << "1 - Vermelho\n2 - Verde\n3 - Azul\n";
+    cin >> opcao;
+
+    cor = (TipoCor)opcao;
+
+    cout << "Cor escolhida: ";
+
+    switch(cor) {
+        case vermelho: cout << "Vermelho"; break;
+        case verde: cout << "Verde"; break;
+        case azul: cout << "Azul"; break;
+        default: cout << "Opcao invalida";
+    }
+
+    return 0;
+}
+
+---------------------------//--------------------------
+
+

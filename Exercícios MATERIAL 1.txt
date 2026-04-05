@@ -1,0 +1,61 @@
+MATERIAL 01 - EXERCÍCIOS 
+
+--------------------------
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int vetor[10];
+
+    // Entrada de dados
+    for(int i = 0; i < 10; i++) {
+        cout << "Digite o valor " << i+1 << ": ";
+        cin >> vetor[i];
+    }
+
+    int *p = vetor; // ponteiro para o vetor
+
+    cout << "\nOrdem normal:\n";
+    for(int i = 0; i < 10; i++) {
+        cout << *(p + i) << " ";
+    }
+
+    cout << "\nOrdem inversa:\n";
+    for(int i = 9; i >= 0; i--) {
+        cout << *(p + i) << " ";
+    }
+
+    return 0;
+}
+
+
+-----------------------------------------------
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int vetor[5];
+    int *p = vetor;
+    int soma = 0;
+
+
+    for(int i = 0; i < 5; i++) {
+        cout << "Digite o valor " << i+1 << ": ";
+        cin >> *(p + i);
+    }
+
+
+    for(int i = 0; i < 5; i++) {
+        soma += *(p + i);
+    }
+
+    float media = soma / 5.0;
+
+    cout << "Media: " << media;
+
+    return 0;
+}
