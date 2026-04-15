@@ -1,0 +1,45 @@
+Exercício 7
+
+TYPEDEF ↓
+
+
+#include <iostream>
+using namespace std;
+
+struct Animal {
+    string nome;
+    string especie;
+    int idade;
+    float peso;
+};
+
+typedef Animal ListaAnimais[10];
+
+int main() {
+    ListaAnimais zoo;
+
+    for(int i = 0; i < 10; i++) {
+        cout << "\nAnimal " << i+1 << endl;
+
+        cout << "Nome: ";
+        cin >> zoo[i].nome;
+
+        cout << "Especie: ";
+        cin >> zoo[i].especie;
+
+        cout << "Idade: ";
+        cin >> zoo[i].idade;
+
+        cout << "Peso: ";
+        cin >> zoo[i].peso;
+    }
+
+    cout << "\n--- Animais ---\n";
+    for(int i = 0; i < 10; i++) {
+        cout << zoo[i].nome << " | " << zoo[i].especie << " | "
+             << zoo[i].idade << " | " << zoo[i].peso << "kg\n";
+    }
+
+    return 0;
+}
+

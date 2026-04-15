@@ -1,0 +1,41 @@
+Exercício 4
+
+STRUCT ↓
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    string nome[100];
+    float nota[100];
+    string status[100];
+    int i = 0;
+    char continuar;
+
+    do {
+        cout << "Nome: ";
+        cin >> nome[i];
+
+        cout << "Nota: ";
+        cin >> nota[i];
+
+        if(nota[i] >= 6)
+            status[i] = "Aprovado";
+        else
+            status[i] = "Reprovado";
+
+        i++;
+
+        cout << "Deseja continuar? (s/n): ";
+        cin >> continuar;
+
+    } while(continuar == 's' || continuar == 'S');
+
+    cout << "\n--- Resultados ---\n";
+    for(int j = 0; j < i; j++) {
+        cout << nome[j] << " - " << nota[j] << " - " << status[j] << endl;
+    }
+
+    return 0;
+}
+

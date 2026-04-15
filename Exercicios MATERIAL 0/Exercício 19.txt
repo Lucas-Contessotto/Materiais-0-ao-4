@@ -1,0 +1,38 @@
+19) MEDIA DA TURMA 
+
+
+
+{
+
+   double nota, soma = 0;
+
+   int total = 0;
+
+
+
+   cout << "Digite notas (negativa para sair): ";
+
+   cin >> nota;
+
+
+
+   while(nota >= 0) {
+
+       soma += nota;
+
+       total++;
+       cin >> nota;
+   }
+
+
+
+     if(total > 0)
+      cout << "Media: " << soma/total;
+
+
+
+   return 0;
+
+}
+
+

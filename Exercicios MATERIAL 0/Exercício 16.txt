@@ -1,0 +1,36 @@
+16) SOMA ENQUANTO POSITIVO 
+
+
+
+{
+
+   int num;
+
+   int soma = 0;
+
+
+
+   cout << "Digite numeros positivos (negativo para sair): ";
+
+   cin >> num;
+
+
+   while(num >= 0) {
+
+     soma += num;
+
+       cin >> num;
+
+   }
+
+
+
+   cout << "Soma: " << soma;
+
+
+
+   return 0;
+
+}
+
+

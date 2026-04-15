@@ -1,0 +1,61 @@
+12) MAIOR ENTRE TRÊS NUMEROS 
+
+
+
+\#include <iostream>
+
+
+
+using namespace std;
+
+
+
+   int main() {
+
+   int n1, n2, n3, maior;
+
+
+
+   cout << "Digite tres numeros distintos: ";
+
+   cin >> n1 >> n2 >> n3;
+
+
+
+   maior = n1;  // assume que o primeiro é o maior
+
+
+
+
+   if(n2 > maior)
+
+
+       maior = n2;
+
+
+
+
+   if(n3 > maior)
+
+
+      maior = n3;
+
+
+
+
+  cout << "O maior numero e: " << maior;
+
+
+
+
+   return 0;
+
+}
+
+
+
+
+
+
+
+

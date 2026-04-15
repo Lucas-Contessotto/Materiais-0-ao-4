@@ -1,0 +1,27 @@
+Exercício 2
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int vetor[5];
+    int *p = vetor;
+    int soma = 0;
+
+
+    for(int i = 0; i < 5; i++) {
+        cout << "Digite o valor " << i+1 << ": ";
+        cin >> *(p + i);
+    }
+
+
+    for(int i = 0; i < 5; i++) {
+        soma += *(p + i);
+    }
+
+    float media = soma / 5.0;
+
+    cout << "Media: " << media;
+
+    return 0;
+}

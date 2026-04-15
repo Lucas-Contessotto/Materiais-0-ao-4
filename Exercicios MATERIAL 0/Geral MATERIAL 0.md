@@ -180,7 +180,7 @@ int main(){
 
 
 
-05\) CONDIÇÕES DE PAGAMENTO 
+05) CONDIÇÕES DE PAGAMENTO 
 
 
 

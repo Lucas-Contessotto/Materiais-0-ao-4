@@ -1,0 +1,41 @@
+05) CONDIÇÕES DE PAGAMENTO 
+
+
+
+{
+
+  double preco;
+
+   int codigo;
+
+
+
+   cout << "Preco etiqueta: ";
+
+   cin >> preco;
+
+   cout << "Codigo pagamento: ";
+   cin >> codigo;
+
+
+
+   switch(codigo) {
+
+       case 1: cout << "Total: " << preco \* 0.9; break;
+
+       case 2: cout << "Total: " << preco \* 0.95; break;
+       case 3: cout << "Total: " << preco; break;
+       case 4: cout << "Total: " << preco \* 1.10; break;
+       default: cout << "Codigo invalido";
+
+   }
+
+
+
+   return 0;
+
+}
+
+
+
+

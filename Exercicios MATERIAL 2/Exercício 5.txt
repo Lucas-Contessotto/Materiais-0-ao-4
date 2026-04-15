@@ -1,0 +1,30 @@
+Exercício 5
+
+STRUCT ↓
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    string prato;
+    int quantidade;
+    float preco;
+
+    do {
+        cout << "Nome do prato: ";
+        cin >> prato;
+
+        cout << "Quantidade: ";
+        cin >> quantidade;
+
+        cout << "Preco total (digite 0 para sair): ";
+        cin >> preco;
+
+        if(preco == 0) break;
+
+        cout << "Pedido registrado!\n\n";
+
+    } while(true);
+
+    return 0;
+}

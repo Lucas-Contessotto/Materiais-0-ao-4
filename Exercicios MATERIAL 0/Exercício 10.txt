@@ -1,0 +1,70 @@
+10) PESQUISA DE CINEMA 
+
+
+
+{
+
+   int idade, op;
+
+   int total=0;
+
+   int soma=0, otimo=0, bom=0, regular=0;
+
+
+
+   do {
+
+       cout << "Digite a idade (negativa para sair): ";
+
+       cin >> idade;
+
+
+
+       if(idade >= 0){
+
+          cout << "Opiniao (1=Otimo, 2=Bom, 3=Regular): ";
+
+           cin >> op;
+
+
+
+         total++;
+
+           soma += idade;
+
+
+
+          if(op == 1) otimo++;
+
+           else if(op == 2) bom++;
+
+           else if(op == 3) regular++;
+
+       }
+
+
+
+&nbsp;   } while(idade >= 0);
+
+
+
+   if(total > 0){
+
+      cout << "\\nTotal de pessoas: " << total << endl;
+
+      cout << "Media de idade: " << (double)soma/total << endl;
+
+      cout << "Otimo: " << (otimo\*100.0/total) << "%\\n";
+
+      cout << "Bom: " << (bom\*100.0/total) << "%\\n";
+
+      cout << "Regular: " << (regular\*100.0/total) << "%\\n";
+
+   }
+
+
+
+   return 0;
+
+}
+

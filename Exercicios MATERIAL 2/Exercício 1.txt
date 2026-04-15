@@ -1,0 +1,33 @@
+Exercício 1
+
+STRUCT ↓
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    string nome, sintoma;
+    int idade;
+    char continuar;
+
+    do {
+        cout << "Nome: ";
+        cin >> nome;
+
+        cout << "Idade: ";
+        cin >> idade;
+
+        cout << "Sintoma: ";
+        cin >> sintoma;
+
+        cout << "\nPaciente cadastrado!\n";
+
+        cout << "Deseja continuar? (s/n): ";
+        cin >> continuar;
+
+    } while(continuar == 's' || continuar == 'S');
+
+    return 0;
+}
+
+

@@ -1,0 +1,42 @@
+Exercício 6
+
+TYPEDEF ↓
+
+
+#include <iostream>
+using namespace std;
+
+struct Pessoa {
+    string nome;
+    string endereco;
+    string cpf;
+    int idade;
+};
+
+int main() {
+    Pessoa p[5];
+
+    for(int i = 0; i < 5; i++) {
+        cout << "\nPessoa " << i+1 << endl;
+
+        cout << "Nome: ";
+        cin >> p[i].nome;
+
+        cout << "Endereco: ";
+        cin >> p[i].endereco;
+
+        cout << "CPF: ";
+        cin >> p[i].cpf;
+
+        cout << "Idade: ";
+        cin >> p[i].idade;
+    }
+
+    cout << "\n--- Dados ---\n";
+    for(int i = 0; i < 5; i++) {
+        cout << p[i].nome << " | " << p[i].endereco << " | "
+             << p[i].cpf << " | " << p[i].idade << endl;
+    }
+
+    return 0;
+}

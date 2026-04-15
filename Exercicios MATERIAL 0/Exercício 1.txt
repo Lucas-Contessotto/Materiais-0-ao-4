@@ -1,0 +1,45 @@
+Exercícios Propostos - revisão 01
+
+
+
+01) CALCULO DE IMC 
+
+
+
+int main(){
+
+   double peso, altura, imc;
+
+
+
+   cout << "Digite o peso: ";
+   cin >> peso;
+   cout << "Digite a altura: ";
+
+  cin >> altura;
+
+
+
+   imc = peso / (altura, 2);
+
+
+
+  if (imc < 20)
+
+      cout << "Abaixo do peso";
+
+   else if (imc >= 20 \&\& imc < 25)
+
+      cout << "Peso ideal";
+
+   else
+
+      cout << "Acima do peso";
+
+
+
+   return 0;
+
+}
+
+

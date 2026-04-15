@@ -1,0 +1,96 @@
+13) SITUAÇÃO DO ALUNO 
+
+
+
+\#include <iostream>
+
+
+
+using namespace std;
+
+
+
+
+   int main(){
+
+
+   double nota;
+
+
+   cout << "Digite a nota: ";
+
+
+   cin >> nota;
+
+
+
+
+   if(nota >= 6)
+
+
+       cout << "Aprovado";
+
+
+  else if(nota >= 5)
+
+
+       cout << "Recuperacao";
+
+
+   else if (nota >= 4  )
+
+
+       cout << "Reprovado";
+
+
+
+
+   return 0;
+
+}
+
+
+
+
+   do {
+
+
+       cout << "\\n1 - Ola\\n"
+
+       cout << "3 - Sair\n";   
+
+       cout << "2 - Seu nome\\n";
+
+
+
+       cout << "Escolha: ";
+
+       cin >> op;
+
+
+
+      switch(op) {
+
+           case 1: cout << "Ola!\\n"; break;
+
+           case 2: cout << "Lucas\\n"; break;
+
+           case 3: cout << "Saindo...\\n"; break;
+
+           default: cout << "Opcao invalida\\n";
+
+       }
+
+
+
+   } while(op != 3);
+
+
+
+   return 0;
+
+}
+
+
+
+

@@ -1,0 +1,39 @@
+09) ALUNO MAIS ALTO E MAIS BAIXO 
+
+
+
+{
+
+   int num, numMaior, numMenor;
+
+   double alt, maior=0, menor=999;
+
+
+
+   for(int i=0; i<10; i++){
+
+      cin >> num >> alt;
+
+
+
+      if(alt > maior){
+
+           maior = alt;
+
+           numMaior = num;
+
+       }
+
+
+
+       if(alt < menor){
+
+          menor = alt;
+
+          numMenor = num;
+
+      }
+   }
+
+
+

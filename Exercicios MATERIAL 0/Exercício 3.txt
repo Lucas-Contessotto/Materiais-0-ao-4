@@ -1,0 +1,45 @@
+03) SALARIO A RECEBER 
+
+
+
+
+
+\#include <iostream>
+
+
+
+using namespace std;
+
+
+
+int main(){
+
+   double horas, salarioMin, valorHora, bruto, imposto, liquido;
+
+
+   cout << "Horas trabalhadas: ";
+
+  cin >> horas;
+
+  cout << "Salario minimo: ";
+
+   cin >> salarioMin;
+
+
+
+ valorHora = salarioMin / 2;
+
+   bruto = horas \* valorHora;
+   imposto = bruto \* 0.03;
+   liquido = bruto - imposto;
+
+
+
+ cout << "Salario a receber: " << liquido;
+
+
+
+   return 0;
+
+}
+

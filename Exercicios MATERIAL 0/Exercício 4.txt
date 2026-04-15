@@ -1,0 +1,39 @@
+04)REAJUSTE SALARIAL 
+
+
+
+{
+
+  double salario, novo;
+
+
+  cout << "Digite o salario: ";
+
+   cin >> salario;
+
+
+
+  if (salario < 1000)
+
+     novo = salario \* 1.15;
+
+  else if (salario <= 1500)
+
+     novo = salario \* 1.10;
+
+  else
+
+      novo = salario \* 1.05;
+
+
+
+ cout << "Novo salario: " << novo;
+
+
+
+   return 0;
+
+}
+
+
+

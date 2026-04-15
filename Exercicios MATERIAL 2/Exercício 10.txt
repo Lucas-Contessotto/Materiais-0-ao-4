@@ -1,0 +1,31 @@
+Exercício 10
+
+TYPEDEF ↓
+
+#include <iostream>
+using namespace std;
+
+enum Cores {vermelho = 1, verde, azul};
+typedef Cores TipoCor;
+
+int main() {
+    TipoCor cor;
+    int opcao;
+
+    cout << "Escolha uma cor:\n";
+    cout << "1 - Vermelho\n2 - Verde\n3 - Azul\n";
+    cin >> opcao;
+
+    cor = (TipoCor)opcao;
+
+    cout << "Cor escolhida: ";
+
+    switch(cor) {
+        case vermelho: cout << "Vermelho"; break;
+        case verde: cout << "Verde"; break;
+        case azul: cout << "Azul"; break;
+        default: cout << "Opcao invalida";
+    }
+
+    return 0;
+}

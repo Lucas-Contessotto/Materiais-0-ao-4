@@ -1,0 +1,43 @@
+08) ELEIÇÕES 
+
+
+
+{
+
+   int voto, c1=0, c2=0, nulo=0, branco=0, total=0;
+
+
+   do {
+
+       cout << "Digite voto (1,2,3,4 ou 0 para sair): ";
+
+      cin >> voto;
+
+
+
+      if(voto == 1){ c1++; total++; }
+
+       else if(voto == 2){ c2++; total++; }
+
+       else if(voto == 3){ nulo++; total++; }
+
+      else if(voto == 4){ branco++; total++; }
+
+
+
+   } while(voto != 0);
+
+
+
+   cout << "Candidato 1: " << (c1\*100.0/total) << "%\\n";
+   cout << "Candidato 2: " << (c2\*100.0/total) << "%\\n";
+  cout << "Nulos: " << (nulo\*100.0/total) << "%\\n";
+
+   cout << "Brancos: " << (branco\*100.0/total) << "%\\n";
+
+
+
+   return 0;
+
+}
+

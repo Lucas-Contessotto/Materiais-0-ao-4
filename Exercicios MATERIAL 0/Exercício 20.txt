@@ -1,0 +1,28 @@
+20) CONTAGEM REGRESSIVA
+
+
+
+{
+
+   int num;
+
+   cout << "Digite um numero positivo: ";
+   cin >> num;
+
+
+
+   while(num >= 0) {
+
+       cout << num << endl;
+
+       num--;
+
+   }
+
+
+   return 0;
+
+}
+
+
+
